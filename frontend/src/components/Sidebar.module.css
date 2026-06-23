@@ -1,0 +1,127 @@
+.sidebar {
+  background: var(--s1);
+  border-right: 1px solid var(--b1);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.section {
+  padding: 16px;
+  border-bottom: 1px solid var(--b1);
+}
+
+.sectionLabel {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: var(--t4);
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+/* Profile card */
+.profileCard {
+  background: var(--s2);
+  border: 1px solid var(--b1);
+  border-radius: var(--rl);
+  padding: 14px;
+}
+.pbTop {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.avatar {
+  width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0;
+  background: linear-gradient(135deg, var(--blue), var(--violet));
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display); font-weight: 800; font-size: 15px;
+}
+.pbName { font-family: var(--font-display); font-size: 14px; font-weight: 700; }
+.pbRole { font-size: 11px; color: var(--t3); margin-top: 2px; }
+
+/* Score ring */
+.scoreRow   { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.scoreRing  { position: relative; width: 48px; height: 48px; flex-shrink: 0; }
+.scoreNum   {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-mono); font-size: 12px; font-weight: 500;
+}
+.scoreLabel { font-size: 10px; color: var(--t4); margin-bottom: 2px; }
+.scoreDesc  { font-size: 12px; color: var(--t2); }
+
+.skillCloud { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 12px; }
+
+.editBtn {
+  width: 100%; padding: 8px;
+  background: transparent; border: 1px solid var(--b2);
+  color: var(--t3); border-radius: var(--r);
+  font-size: 11px; font-family: var(--font-body);
+  transition: .15s; cursor: pointer;
+}
+.editBtn:hover { border-color: var(--blue); color: var(--blue2); }
+
+/* Sources */
+.srcRow {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 0;
+}
+.srcDot      { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+.srcName     { font-size: 11px; color: var(--t2); flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.srcBarWrap  { width: 44px; height: 3px; background: var(--b1); border-radius: 2px; overflow: hidden; flex-shrink: 0; }
+.srcBar      { height: 100%; border-radius: 2px; transition: width .5s; }
+.srcCount    { font-size: 10px; color: var(--t4); font-family: var(--font-mono); min-width: 16px; text-align: right; }
+.srcStatus   { font-size: 8px; }
+.statusOk    { color: var(--green); }
+.statusErr   { color: var(--rose); }
+
+/* Scan button */
+.scanBtn {
+  width: 100%; padding: 10px;
+  background: var(--blue); border: none;
+  border-radius: var(--r); color: #fff;
+  font-size: 13px; font-weight: 600;
+  font-family: var(--font-display);
+  cursor: pointer; transition: .2s;
+  display: flex; align-items: center; justify-content: center; gap: 7px;
+}
+.scanBtn:hover:not(:disabled) { background: var(--blue2); }
+.scanBtn:disabled { opacity: .5; cursor: not-allowed; }
+.spin {
+  width: 14px; height: 14px;
+  border: 2px solid rgba(255,255,255,.3);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin .7s linear infinite;
+  display: inline-block;
+}
+
+/* Stats grid */
+.statsGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.statCard  {
+  background: var(--s2); border: 1px solid var(--b1);
+  border-radius: var(--r); padding: 10px;
+}
+.statNum   { font-family: var(--font-mono); font-size: 20px; font-weight: 500; }
+.statLabel { font-size: 10px; color: var(--t4); margin-top: 1px; }
+
+/* Countdown */
+.countdown {
+  display: flex; align-items: center; justify-content: center;
+  gap: 4px; padding: 10px;
+  background: var(--s2); border: 1px solid var(--b1);
+  border-radius: var(--r);
+}
+.cdUnit  { text-align: center; }
+.cdNum   { font-family: var(--font-mono); font-size: 18px; font-weight: 500; color: var(--cyan); }
+.cdLabel { font-size: 9px; color: var(--t4); text-transform: uppercase; letter-spacing: .5px; }
+.cdSep   { font-family: var(--font-mono); font-size: 18px; color: var(--b2); padding-bottom: 12px; }
+.cdSub   { font-size: 10px; color: var(--t4); text-align: center; margin-top: 6px; }
+
+/* Skeleton */
+.skRow { display: block; }

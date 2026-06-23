@@ -1,0 +1,72 @@
+.overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,.75);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 500; padding: 20px;
+  animation: fadeIn .15s ease;
+}
+
+.modal {
+  background: var(--s1);
+  border: 1px solid var(--b2);
+  border-radius: var(--rxl);
+  width: 100%; max-width: 480px;
+  max-height: 90vh; overflow-y: auto;
+}
+
+.header {
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--b1);
+  display: flex; align-items: center; justify-content: space-between;
+}
+.headerTitle { font-family: var(--font-display); font-size: 15px; font-weight: 700; }
+.close {
+  background: none; border: none;
+  color: var(--t3); font-size: 22px; cursor: pointer;
+  line-height: 1; transition: .1s;
+}
+.close:hover { color: var(--t1); }
+
+.body {
+  padding: 18px 20px;
+  display: flex; flex-direction: column; gap: 13px;
+}
+
+.field  { display: flex; flex-direction: column; gap: 5px; }
+.label  {
+  font-size: 11px; color: var(--t3);
+  font-weight: 600; letter-spacing: .4px;
+  font-family: var(--font-mono);
+}
+.input {
+  width: 100%;
+  background: var(--s2); border: 1px solid var(--b1);
+  border-radius: var(--r);
+  padding: 9px 12px; color: var(--t1);
+  font-size: 13px; font-family: var(--font-body);
+  outline: none; transition: .15s;
+}
+.input:focus       { border-color: var(--blue); }
+.input::placeholder{ color: var(--t4); }
+
+.footer {
+  padding: 14px 20px;
+  border-top: 1px solid var(--b1);
+  display: flex; justify-content: flex-end; gap: 8px;
+}
+.cancel {
+  padding: 9px 15px; background: transparent;
+  border: 1px solid var(--b2); color: var(--t2);
+  border-radius: var(--r); font-size: 12px; font-family: var(--font-body);
+  cursor: pointer; transition: .15s;
+}
+.cancel:hover { color: var(--t1); }
+.save {
+  padding: 9px 20px; background: var(--blue); color: #fff;
+  border: none; border-radius: var(--r);
+  font-size: 13px; font-weight: 700;
+  font-family: var(--font-display); cursor: pointer;
+  transition: .2s;
+}
+.save:hover:not(:disabled) { background: var(--blue2); }
+.save:disabled { opacity: .5; cursor: not-allowed; }

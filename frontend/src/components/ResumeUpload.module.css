@@ -1,0 +1,333 @@
+/* ── Container ────────────────────────────────────────────────── */
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+/* ── Header ───────────────────────────────────────────────────── */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.headerIcon {
+  font-size: 24px;
+  line-height: 1;
+}
+.title {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--t1);
+  margin-bottom: 2px;
+}
+.subtitle {
+  font-size: 12px;
+  color: var(--t3);
+}
+.hasResumeTag {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--green);
+  background: var(--green-g);
+  border: 1px solid rgba(41,232,154,.2);
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+.greenDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--green);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* ── Drop zone ────────────────────────────────────────────────── */
+.dropZone {
+  border: 2px dashed var(--b2);
+  border-radius: var(--rl);
+  background: var(--s1);
+  cursor: pointer;
+  transition: border-color .2s, background .2s;
+  outline: none;
+  overflow: hidden;
+}
+.dropZone:hover,
+.dropZone:focus-visible {
+  border-color: var(--blue);
+  background: var(--blue-g);
+}
+.dropZoneDragging {
+  border-color: var(--blue);
+  background: rgba(61,126,255,.08);
+  border-style: solid;
+}
+.dropZoneError {
+  border-color: var(--rose);
+  background: var(--rose-g);
+}
+
+.dropContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px 32px;
+  text-align: center;
+  gap: 8px;
+}
+.dropIcon { margin-bottom: 4px; }
+.dropIconDragging { font-size: 36px; margin-bottom: 4px; }
+.dropTitle {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--t1);
+}
+.dropSub { font-size: 13px; color: var(--t3); }
+.browseLink { color: var(--blue2); text-decoration: underline; }
+.dropHint {
+  font-size: 11px;
+  color: var(--t4);
+  margin-top: 4px;
+  font-family: var(--font-mono);
+}
+.hiddenInput { display: none; }
+
+/* ── Error box ────────────────────────────────────────────────── */
+.errorBox {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: var(--rose-g);
+  border: 1px solid rgba(255,84,112,.25);
+  border-radius: var(--r);
+  padding: 12px 14px;
+  margin: 0 24px 24px;
+  text-align: left;
+}
+.errorIcon { font-size: 16px; color: var(--rose); flex-shrink: 0; margin-top: 1px; }
+.errorTitle { font-size: 13px; font-weight: 600; color: var(--rose); margin-bottom: 3px; }
+.errorMsg   { font-size: 12px; color: var(--t2); line-height: 1.5; }
+.retryBtn {
+  margin-left: auto;
+  padding: 6px 12px;
+  background: transparent;
+  border: 1px solid var(--rose);
+  color: var(--rose);
+  border-radius: var(--r);
+  font-size: 11px;
+  font-family: var(--font-body);
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: .15s;
+}
+.retryBtn:hover { background: var(--rose-g); }
+
+/* ── Uploading state ──────────────────────────────────────────── */
+.uploadingBox {
+  background: var(--s1);
+  border: 1px solid var(--b1);
+  border-radius: var(--rl);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.uploadingHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.uploadingIcon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.spinRing {
+  width: 32px;
+  height: 32px;
+  border: 3px solid var(--b2);
+  border-top-color: var(--blue);
+  border-radius: 50%;
+  animation: spin .8s linear infinite;
+}
+.uploadingTitle {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--t1);
+  margin-bottom: 3px;
+}
+.uploadingFile { font-size: 11px; color: var(--t3); font-family: var(--font-mono); }
+.uploadingPct  {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--blue2);
+}
+
+.progressBarWrap {
+  height: 4px;
+  background: var(--b1);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.progressBar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--blue), var(--blue2));
+  border-radius: 2px;
+  transition: width .3s ease;
+}
+
+.uploadingSteps {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* ── Success state ────────────────────────────────────────────── */
+.successBox {
+  background: var(--s1);
+  border: 1px solid var(--green);
+  border-radius: var(--rl);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  animation: fadeIn .3s ease;
+}
+.successHeader {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.successCheckWrap {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--green-g);
+  border: 2px solid var(--green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.successCheck  { font-size: 20px; color: var(--green); }
+.successTitle  { font-family: var(--font-display); font-size: 15px; font-weight: 700; color: var(--t1); }
+.successSub    { font-size: 12px; color: var(--t3); margin-top: 3px; }
+
+/* Quick scores */
+.quickScores {
+  display: flex;
+  gap: 8px;
+}
+
+/* Skills */
+.skillsPreview { }
+.skillsLabel {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .8px;
+  text-transform: uppercase;
+  color: var(--t4);
+  margin-bottom: 8px;
+  font-family: var(--font-mono);
+}
+.skillsRow   { display: flex; flex-wrap: wrap; gap: 6px; }
+.skillChip {
+  font-size: 11px;
+  padding: 3px 9px;
+  border-radius: 20px;
+  background: var(--blue-g);
+  color: var(--blue2);
+  border: 1px solid rgba(61,126,255,.2);
+  font-family: var(--font-mono);
+  font-weight: 600;
+}
+.skillMore {
+  font-size: 11px;
+  padding: 3px 9px;
+  border-radius: 20px;
+  background: var(--s3);
+  color: var(--t3);
+  border: 1px solid var(--b1);
+}
+
+/* AI Summary */
+.aiSummaryBox {
+  background: var(--s2);
+  border: 1px solid var(--b1);
+  border-radius: var(--r);
+  padding: 12px 14px;
+}
+.aiSummaryLabel {
+  font-size: 10px;
+  font-weight: 700;
+  font-family: var(--font-mono);
+  color: var(--violet);
+  letter-spacing: .5px;
+  margin-bottom: 6px;
+}
+.aiSummaryText {
+  font-size: 12px;
+  color: var(--t2);
+  line-height: 1.7;
+}
+
+/* Actions */
+.successActions { display: flex; gap: 8px; flex-wrap: wrap; }
+.viewAnalysisBtn {
+  padding: 9px 18px;
+  background: var(--blue);
+  color: #fff;
+  border: none;
+  border-radius: var(--r);
+  font-size: 13px;
+  font-weight: 600;
+  font-family: var(--font-display);
+  cursor: pointer;
+  transition: .15s;
+}
+.viewAnalysisBtn:hover { background: var(--blue2); }
+.uploadNewBtn {
+  padding: 9px 14px;
+  background: transparent;
+  border: 1px solid var(--b2);
+  color: var(--t2);
+  border-radius: var(--r);
+  font-size: 12px;
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition: .15s;
+}
+.uploadNewBtn:hover { border-color: var(--b3); color: var(--t1); }
+.deleteBtn {
+  padding: 9px 14px;
+  background: transparent;
+  border: 1px solid rgba(255,84,112,.3);
+  color: var(--rose);
+  border-radius: var(--r);
+  font-size: 12px;
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition: .15s;
+}
+.deleteBtn:hover { background: var(--rose-g); }

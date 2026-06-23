@@ -1,0 +1,168 @@
+.card {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 0;
+  background: var(--s1);
+  border: 1px solid var(--b1);
+  border-radius: var(--rl);
+  overflow: hidden;
+}
+
+/* ── Ring section ─────────────────────────────────────────────── */
+.ringSection {
+  padding: 28px 20px;
+  border-right: 1px solid var(--b1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  background: var(--s2);
+}
+
+.ringWrap {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  flex-shrink: 0;
+}
+
+.ringCenter {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+}
+.ringScore {
+  font-family: var(--font-mono);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;
+}
+.ringGrade {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1;
+  margin-top: 2px;
+}
+.ringLabel {
+  font-size: 10px;
+  color: var(--t4);
+  margin-top: 3px;
+}
+
+.fileInfo {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  color: var(--t2);
+  max-width: 180px;
+  text-align: center;
+}
+.fileIcon  { flex-shrink: 0; }
+.fileName  {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size: 10px;
+}
+.uploadedAt {
+  font-size: 10px;
+  color: var(--t4);
+  text-align: center;
+}
+
+.reanalyseBtn {
+  padding: 7px 14px;
+  background: transparent;
+  border: 1px solid var(--b2);
+  color: var(--t2);
+  border-radius: var(--r);
+  font-size: 11px;
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition: .15s;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 4px;
+}
+.reanalyseBtn:hover:not(:disabled) { border-color: var(--blue); color: var(--blue2); }
+.reanalyseBtn:disabled { opacity: .5; cursor: not-allowed; }
+.spin {
+  width: 11px;
+  height: 11px;
+  border: 2px solid var(--b2);
+  border-top-color: var(--blue2);
+  border-radius: 50%;
+  animation: spin .7s linear infinite;
+  display: inline-block;
+}
+
+/* ── Bars section ─────────────────────────────────────────────── */
+.barsSection {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.barsTitle {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--t1);
+  margin-bottom: 2px;
+}
+
+.barRow { display: flex; flex-direction: column; gap: 4px; }
+.barHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.barLabel { font-size: 12px; color: var(--t2); font-weight: 500; }
+.barValue {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 600;
+}
+.barMax   { font-size: 10px; color: var(--t4); }
+.barTrack {
+  height: 6px;
+  background: var(--b1);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.barFill  {
+  height: 100%;
+  border-radius: 3px;
+  transition: width .8s ease;
+}
+.barDesc  { font-size: 10px; color: var(--t4); }
+
+/* ── Legend ───────────────────────────────────────────────────── */
+.legend {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  margin-top: 4px;
+  padding-top: 12px;
+  border-top: 1px solid var(--b1);
+}
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.legendDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.legendLabel { font-size: 10px; color: var(--t3); font-family: var(--font-mono); }
