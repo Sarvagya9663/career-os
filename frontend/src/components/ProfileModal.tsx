@@ -30,7 +30,10 @@ export default function ProfileModal({ user, onClose, onSave }: Props) {
         name:          form.name,
         role:          form.role,
         experience:    parseInt(form.experience) || 0,
-        skills:        form.skills.split(',').map((s) => s.trim()).filter(Boolean),
+        skills: form.skills
+  .split(',')
+  .map((s: string) => s.trim())
+  .filter((s: string) => s.length > 0),
         location:      form.location,
         salary_expect: form.salary_expect || undefined,
         github_url:    form.github_url    || undefined,
