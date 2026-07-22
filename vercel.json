@@ -5,11 +5,5 @@
   "outputDirectory": "frontend/.next",
   "installCommand": "cd frontend && npm install",
   "framework": "nextjs",
-  "regions": ["bom1"],
-  "env": {
-    "NEXT_PUBLIC_API_URL": {
-      "description": "URL of your Railway backend (e.g. https://career-os.up.railway.app)",
-      "required": true
-    }
-  }
+  "regions": ["bom"]
 }
