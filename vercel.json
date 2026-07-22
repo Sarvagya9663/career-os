@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "name": "career-os-frontend",
-  "buildCommand": "cd frontend && npm install && npm run build",
-  "outputDirectory": "frontend/.next",
-  "installCommand": "cd frontend && npm install",
+
+  "buildCommand": "npm run build",
+  
+  "installCommand": "npm install",
   "framework": "nextjs",
   "regions": ["bom"]
 }
